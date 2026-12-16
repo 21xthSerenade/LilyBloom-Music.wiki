@@ -45,7 +45,7 @@ Confirm you are signed in to the right account, then check the language, content
 
 ## Still stuck?
 
-[Open an issue](https://github.com/21xthSerenade/LilyTunes/issues) and include:
+[Open an issue](https://github.com/21xthSerenade/LilyBloom-Music/issues) and include:
 
 - Your device model and Android version.
 - The LilyBloom Music version you installed.
