@@ -14,7 +14,7 @@ Local downloads and in-app settings from the old package may not carry over. Ins
 
 ## Install steps
 
-1. Open the [Releases page](https://github.com/21xthSerenade/LilyTunes/releases/latest) and download the APK that matches your device:
+1. Open the [Releases page](https://github.com/21xthSerenade/LilyBloom-Music/releases/latest) and download the APK that matches your device:
    - **arm64-v8a** — recommended for most modern phones.
    - **universal** — works on any device, with a larger file size.
    - **x86_64** — for emulators and x86_64 devices.
@@ -41,8 +41,8 @@ Support for Android TV and Wear OS exists in the codebase, but it is **untested*
 You will need JDK 17 and the Android SDK (API 36).
 
 ```bash
-git clone https://github.com/21xthSerenade/LilyTunes.git
-cd LilyTunes
+git clone https://github.com/21xthSerenade/LilyBloom-Music.git
+cd LilyBloom-Music
 ./gradlew assembleGithubUniversalDebug
 ```
 
