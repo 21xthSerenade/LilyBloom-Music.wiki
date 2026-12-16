@@ -18,7 +18,7 @@ LilyBloom Music now uses a new package name, so Android treats it as a different
 
 ## How do I update?
 
-Use the built-in updater in the app, or download a newer APK from the [Releases page](https://github.com/21xthSerenade/LilyTunes/releases/latest) and install it over your current version.
+Use the built-in updater in the app, or download a newer APK from the [Releases page](https://github.com/21xthSerenade/LilyBloom-Music/releases/latest) and install it over your current version.
 
 ## Can I watch videos?
 
@@ -50,4 +50,4 @@ No. LilyBloom Music is for Android, and no iOS or desktop version is promised.
 
 ## Where do I report a bug or request a feature?
 
-Please [open an issue](https://github.com/21xthSerenade/LilyTunes/issues) with your device model, Android version, app version, and the steps to reproduce the problem.
+Please [open an issue](https://github.com/21xthSerenade/LilyBloom-Music/issues) with your device model, Android version, app version, and the steps to reproduce the problem.
