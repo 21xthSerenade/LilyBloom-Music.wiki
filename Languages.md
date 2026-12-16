@@ -16,6 +16,6 @@ Recommendations, charts, and catalogue availability depend on your YouTube Music
 
 ## Found a translation issue?
 
-Even with complete coverage, a phrase can still read awkwardly. If you spot one, please [open an issue](https://github.com/21xthSerenade/LilyTunes/issues) and mention the language, the screen, and the wording you saw.
+Even with complete coverage, a phrase can still read awkwardly. If you spot one, please [open an issue](https://github.com/21xthSerenade/LilyBloom-Music/issues) and mention the language, the screen, and the wording you saw.
 
 See also: [[Icons]] · [[FAQ]]
