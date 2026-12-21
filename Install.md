@@ -49,3 +49,7 @@ cd LilyBloom-Music
 The APK will be generated in `app/build/outputs/apk/githubUniversal/debug/`.
 
 See also: [[FAQ]] · [[Troubleshooting]]
+
+## Permission greyed out, restricted settings
+
+Some permissions, such as display over other apps for Floating Lyrics and Dynamic Island, may be greyed out. That is Android blocking restricted settings because LilyBloom was installed from an APK outside the Play Store, a normal Android protection, not a LilyBloom bug. Unlock it once per install: Settings, Apps, LilyBloom Music, three-dot menu top right, Allow restricted settings, confirm with PIN, fingerprint, or password, then go back and enable the permission.

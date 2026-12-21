@@ -50,3 +50,11 @@ Confirm you are signed in to the right account, then check the language, content
 - Your device model and Android version.
 - The LilyBloom Music version you installed.
 - What you expected, what happened, and the steps to reproduce it.
+
+## Dynamic Island capsule cannot be tapped
+
+Park the capsule slightly below the status bar and camera, not flush with the very top. Android reserves the top strip for the system, so a capsule pushed all the way up cannot receive your tap and the expanded card will never open. Recalibrate its position with a small gap below the camera. System notification icons can still draw above the mini capsule, that status bar layer belongs to Android.
+
+## Permission greyed out
+
+See restricted settings in [[Install]]: Settings, Apps, LilyBloom Music, three-dot menu, Allow restricted settings, confirm, then enable the permission.
